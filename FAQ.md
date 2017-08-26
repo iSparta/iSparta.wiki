@@ -1,0 +1,2 @@
++ macOS 10.9\~10.11 support    
+    From 2.1 we update to libwebp 0.6.0, which has only 10.12 precompiled build. For 10.9\~10.11 user, go to download [ver0.5.2](https://storage.googleapis.com/downloads.webmproject.org/releases/webp/libwebp-0.5.2-mac-10.9.tar.gz) and place `cwebp` and `webpmux` files into `/Applications/iSparta.app/Contents/Resources/app.nw/app/libs/webp/mac/` to replace the original files.
